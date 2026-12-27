@@ -10,7 +10,7 @@ A grounded, citation-backed Question-Answering system built completely from scra
 - **Repository:** https://github.com/Laraib-code23/rag-from-scratch-p2
 
 ## Demo Video
-- **Walkthrough (cited answers + refusal):** [Watch Demo Video](<PASTE_YOUR_UNLISTED_YOUTUBE_OR_GOOGLE_DRIVE_LINK>)
+- **Walkthrough (cited answers + refusal):** [Watch Demo Video](https://www.loom.com/share/d83bfeb6f53e487ba4a76a820bc166d8)
 
 ## Problem
 Standard LLM chatbots hallucinate bakery policies (refund windows, deposit rules, allergen safety) when they guess instead of reading official documents. This project solves that by building a transparent, measurable RAG pipeline that:
