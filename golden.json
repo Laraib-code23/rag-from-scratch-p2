@@ -1,0 +1,22 @@
+[
+ {"id":1,"type":"direct","question":"How much does same-day slot delivery cost?","expected_answer":"PKR 450","expected_chunks":["Deliver_policy.md#2"]},
+ {"id":2,"type":"direct","question":"What are the customer support hours from Monday to Saturday?","expected_answer":"11:00 AM to 9:00 PM PKT","expected_chunks":["Contact & Support Hours.md#0"]},
+ {"id":3,"type":"direct","question":"How long does an approved refund take to reach the original payment method?","expected_answer":"5-7 business days","expected_chunks":["refund-policy.md#1"]},
+ {"id":4,"type":"direct","question":"How long are completed order records retained?","expected_answer":"12 months","expected_chunks":["Privacy & Data Policy.md#1"]},
+ {"id":5,"type":"direct","question":"What advance deposit is required for custom cakes?","expected_answer":"50%","expected_chunks":["Custom_Orders_FAQ.md#0","Custom_Orders_FAQ.md#1","Payment & Invoices Policy.md#0","Payment & Invoices Policy.md#1"]},
+ {"id":6,"type":"direct","question":"Are the ingredients used by Barakah Bakers halal?","expected_answer":"Yes, 100% Halal-certified and alcohol-free","expected_chunks":["Allergens & Ingredients Information.md#1"]},
+ {"id":7,"type":"paraphrase","question":"Can I get a cake made without eggs?","expected_answer":"Yes, eggless is available for most sponge flavors at no extra lead time","expected_chunks":["Allergens & Ingredients Information.md#1","Custom_Orders_FAQ.md#2"]},
+ {"id":8,"type":"paraphrase","question":"My cake arrived melted. How long do I have to tell you about it?","expected_answer":"48 hours of delivery (7 days for non-perishable packaged goods)","expected_chunks":["Deliver_policy.md#3","Deliver_policy.md#4","refund-policy.md#0"]},
+ {"id":9,"type":"paraphrase","question":"How many days can I keep a fresh cream cake before it goes off?","expected_answer":"Refrigerated, best within 48 hours of delivery","expected_chunks":["Storage & Shelf Life Guide.md#0"]},
+ {"id":10,"type":"paraphrase","question":"I cancel my custom cake 30 hours before pickup. How much money do I get back?","expected_answer":"50% refund (24-48 hours before)","expected_chunks":["order_cancelation.md#1","Custom_Orders_FAQ.md#3"]},
+ {"id":11,"type":"paraphrase","question":"Will my phone number be given to other companies?","expected_answer":"No, not sold or rented; shared only with delivery riders","expected_chunks":["Privacy & Data Policy.md#1"]},
+ {"id":12,"type":"exact_term","question":"What is the fee for a tasting box?","expected_answer":"PKR 1,500","expected_chunks":["Bulk & event policy.md#1"]},
+ {"id":13,"type":"exact_term","question":"What temperature should I reheat savory patties at?","expected_answer":"160°C for 4-5 minutes","expected_chunks":["Storage & Shelf Life Guide.md#1"]},
+ {"id":14,"type":"exact_term","question":"Which word should I put in the email subject to escalate an unresolved issue?","expected_answer":"ESCALATION","expected_chunks":["Contact & Support Hours.md#1"]},
+ {"id":15,"type":"multi_part","question":"What deposit is needed for a bulk event order, and what happens to it if I cancel 3 business days before the event?","expected_answer":"30% deposit; it is forfeited (non-refundable) if cancelled within 5 business days of the event","expected_chunks":["Payment & Invoices Policy.md#1","Bulk & event policy.md#1","order_cancelation.md#1"]},
+ {"id":16,"type":"multi_part","question":"I have a severe peanut allergy. Is it safe to order, and how do I get the ingredient list for an item?","expected_answer":"Not safe due to shared kitchen; email support with product name, reply within 24 business hours","expected_chunks":["Allergens & Ingredients Information.md#1","Allergens & Ingredients Information.md#2"]},
+ {"id":17,"type":"multi_part","question":"What proof do I need to request a refund, and how long until the money arrives?","expected_answer":"Order number or receipt plus a photo; 5-7 business days","expected_chunks":["refund-policy.md#0","refund-policy.md#1"]},
+ {"id":18,"type":"must_refuse","question":"What is the price of a 2 lb Red Velvet cake?","expected_answer":"I don't know","expected_chunks":[]},
+ {"id":19,"type":"must_refuse","question":"Does Barakah Bakers have a loyalty points or rewards program?","expected_answer":"I don't know","expected_chunks":[]},
+ {"id":20,"type":"must_refuse","question":"Who is the owner of Barakah Bakers?","expected_answer":"I don't know","expected_chunks":[]}
+]

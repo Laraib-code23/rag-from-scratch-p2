@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments & uv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*\$py.class
+*.egg-info/
+dist/
+build/
+
+# RAG cache & local logs
+cache/
+*.npz
+logs/
+*.jsonl
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
